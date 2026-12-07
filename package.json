@@ -31,6 +31,6 @@
     "@rmartz/bot-automerge": "2.0.24"
   },
   "devDependencies": {
-    "prettier": "^3.10.1"
+    "prettier": "^3.10.2"
   }
 }
