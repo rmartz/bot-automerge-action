@@ -21,14 +21,14 @@
   },
   "license": "MIT",
   "engines": {
-    "node": ">=20.11.0"
+    "node": ">=26.0.0"
   },
   "scripts": {
     "format": "prettier --write .",
     "format:check": "prettier --check ."
   },
   "dependencies": {
-    "@rmartz/bot-automerge": "2.0.24"
+    "@rmartz/bot-automerge": "3.0.11"
   },
   "devDependencies": {
     "prettier": "^3.10.2"

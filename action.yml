@@ -62,7 +62,7 @@ inputs:
     required: false
     default: ''
   node-version:
-    description: 'Node.js version to run the CLI under. Pass an older version to keep running on it.'
+    description: 'Node.js version to run the CLI under. The CLI requires Node.js 26 or later.'
     required: false
     default: '26'
 
