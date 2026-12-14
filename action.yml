@@ -49,7 +49,7 @@ inputs:
   release-please-token:
     description: >-
       DEPRECATED — pass the PAT as `token` instead; this input will be removed in
-      the next major. When set, it still overrides `token` on the release-please /
+      a future major. When set, it still overrides `token` on the release-please /
       other-bot path only, and the run logs a deprecation warning.
     required: false
     default: ''
@@ -62,7 +62,7 @@ inputs:
     required: false
     default: ''
   node-version:
-    description: 'Node.js version to run the CLI under. Pass an older version to keep running on it.'
+    description: 'Node.js version to run the CLI under. The CLI requires Node.js 26 or later.'
     required: false
     default: '26'
 
@@ -137,7 +137,7 @@ runs:
       shell: bash
       run: >-
         echo "::warning title=bot-automerge-action::The release-please-token input is
-        deprecated and will be removed in the next major. Pass the PAT as token
+        deprecated and will be removed in a future major. Pass the PAT as token
         instead; it now governs both the Dependabot and release-please paths."
     - name: Enable auto-merge (release-please / other bot)
       if: steps.origin.outputs.trusted == 'true' && github.event.pull_request.user.login != 'dependabot[bot]'
