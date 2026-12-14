@@ -89,4 +89,4 @@ not fire.
 
 `release-please-token`, which once carried the PAT for the release-please path
 only, is deprecated: when set it still overrides `token` on that path and logs a
-warning, and it will be removed in the next major.
+warning, and it will be removed in a future major.

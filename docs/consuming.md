@@ -191,7 +191,7 @@ _Settings → Secrets and variables → Actions_ and _→ Dependabot_.
 > **`release-please-token` is deprecated.** It used to carry the PAT for the
 > release-please path only, which is how the Dependabot gap went unnoticed. It still
 > works — when set it overrides `token` on the release-please path and logs a
-> warning — but it will be removed in the next major. Move the PAT to `token`.
+> warning — but it will be removed in a future major. Move the PAT to `token`.
 
 ## Skip PRs that can never qualify (Shape B only)
 
